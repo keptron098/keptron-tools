@@ -188,13 +188,25 @@ def load_matched(out_dir: str) -> Dict[str, List[Dict]]:
 
 
 def write_csv(path: str, records: List[Dict]) -> None:
+    """Write via a tempfile + atomic replace. If the destination is locked
+    (commonly: Excel has the file open on Windows), log a warning and skip
+    this write rather than crashing — the next rolling write will catch up."""
     if not records:
         return
-    with open(path, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=CSV_FIELDS, extrasaction="ignore")
-        w.writeheader()
-        for r in records:
-            w.writerow(r)
+    tmp = path + ".tmp"
+    try:
+        with open(tmp, "w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=CSV_FIELDS, extrasaction="ignore")
+            w.writeheader()
+            for r in records:
+                w.writerow(r)
+        os.replace(tmp, path)
+    except PermissionError:
+        print(f"    [write locked — close {os.path.basename(path)} in Excel; skipping this write]")
+        try:
+            os.remove(tmp)
+        except OSError:
+            pass
 
 
 def read_partial(path: str) -> Tuple[List[Dict], Set[str]]:
