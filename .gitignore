@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+data/
+site_cache.json
+sent_log.csv
+preview_emails.txt
+
+*_config.json
+!*_config.example.json
+
+probe_*.py
