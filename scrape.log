@@ -1,0 +1,68 @@
+
+======================================================================
+NIC-N x MUMBAI   filters: clinics, diagnostic_labs
+======================================================================
+  Total pages: 138
+  [p.20/138] page_hits=5 section_new=64 running_total=66
+  [p.40/138] page_hits=1 section_new=108 running_total=111
+  [p.60/138] page_hits=2 section_new=157 running_total=160
+  [p.80/138] page_hits=3 section_new=209 running_total=214
+  [p.100/138] page_hits=6 section_new=291 running_total=296
+  [p.120/138] page_hits=3 section_new=397 running_total=403
+  [p.138/138] page_hits=2 section_new=458 running_total=465
+  NIC-N listings DONE. Matched 458 new companies.
+  Fetching 458 detail pages...
+    [1/458] /www.zaubacorp.com/BREACH-CANDY-HOSPITAL-TRUST-U85100MH1946GAT005082 OK
+    [2/458] acorp.com/BABULNATH-POLYCLINIC-PRIVATE-LIMITED-U85110MH1996PTC096914 OK
+    [3/458] tps://www.zaubacorp.com/SHANTI-DIAGNOSTICS-LTD-U85100MH1986PLC038878 OK
+    [4/458] .zaubacorp.com/SAMIT-DIAGNOSTIC-CENTRE-PVT-LTD-U85100MH1992PTC069726 OK
+    [5/458] orp.com/SOLEIL-DIAGNOSTICS-OPC-PRIVATE-LIMITED-U85300MH2020OPC342584 OK
+    [6/458] m/PARAKH-CLINICAL-LABORATORIES-PRIVATE-LIMITED-U85100MH2009PTC196736 OK
+    [7/458] ERAL-HOSPITAL-HONORARY-CONSULTANTS-ASSOCIATION-U85110MH1997NPL106576 OK
+    [8/458] -HOSPITAL-AND-RESEA-RCH-CENTRE-PRIVATE-LIMITED-U85110MH1994PTC083163 OK
+    [9/458] INSTAR-INDIA-CLINICAL-RESEARCH-PRIVATE-LIMITED-U85195MH2006PTC159011 OK
+    [10/458] .zaubacorp.com/AFFARY-HOSPITAL-PRIVATE-LIMITED-U85300MH2022PTC394948 OK
+    [11/458] ubacorp.com/MHATRE-DIAGNOSTICS-PRIVATE-LIMITED-U85195MH1993PTC072767 OK
+    [12/458] AL-MEDICAL-COLLEGE-AND-RESEARCH-CENTRE-PVT-LTD-U85110MH2006PTC163454 OK
+    [13/458] ubacorp.com/HESTER-DIAGNOSTICS-PRIVATE-LIMITED-U85195MH1998PTC115289 OK
+    [14/458] om/ASHOK-BIRLA-APOLLO-HOSPITAL-PRIVATE-LIMITED-U85110MH2008PTC187084 OK
+    [15/458] -HOSPITALS-AND-RESEARCH-CENTRE-PRIVATE-LIMITED-U85110MH1997PTC104836 OK
+    [16/458] zaubacorp.com/RANA-DIAGNOSTICS-PRIVATE-LIMITED-U85110MH1999PTC172857 OK
+    [17/458] om/DATT-HOSPITALS-AND-RESEARCH-PRIVATE-LIMITED-U85110MH2007PTC172117 OK
+    [18/458] aubacorp.com/ETERNE-CLINIC-OPC-PRIVATE-LIMITED-U85110MH2022OPC378533 FAIL
+    [19/458] ww.zaubacorp.com/HTEE-HOSPITAL-PRIVAET-LIMITED-U85190MH2023PTC397097 OK
+    [20/458] bacorp.com/PROMINENT-HOSPITALS-PRIVATE-LIMITED-U85100MH2005PTC159146 OK
+    [21/458] m/QUALITAS-CLINICARE-SOLUTIONS-PRIVATE-LIMITED-U85100MH2009PTC192112 OK
+    [22/458] S-HOSPITAL-AND-RESEARCH-CENTRE-PRIVATE-LIMITED-U85110MH2008PTC184271 OK
+    [23/458] aubacorp.com/SAITIRTH-HOSPITAL-PRIVATE-LIMITED-U85110MH1988PTC049061 OK
+    [24/458] corp.com/GONDHALEKAR-HOSPITALS-PRIVATE-LIMITED-U85190MH1992PTC068974 OK
+    [25/458] ww.zaubacorp.com/RALF-HOSPITAL-PRIVATE-LIMITED-U85100MH2020PTC350926 OK
+    [26/458] GNOSTIC-AND-HEALTH-CARE-CENTER-PRIVATE-LIMITED-U85110MH2005PTC355993 OK
+    [27/458] om/DR-PATKAR-S-IMAGING-CENTRES-PRIVATE-LIMITED-U85310MH2016PTC284386 OK
+    [28/458] OMKAR-MULTISPEACILITY-HOSPITAL-PRIVATE-LIMITED-U85100MH2015PTC271297 OK
+    [29/458] aubacorp.com/SUSHILA-HOSPITALS-PRIVATE-LIMITED-U85100MH1998PTC115316 OK
+    [30/458] CHITRA-SCAN-AND-IMAGING-CENTER-PRIVATE-LIMITED-U85199MH2001PTC131407 OK
+Traceback (most recent call last):
+  File "C:\Users\vaibhav\Desktop\keptrol_scraping_tools\keptron-tools\run_scraper_keptron.py", line 393, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\vaibhav\Desktop\keptrol_scraping_tools\keptron-tools\run_scraper_keptron.py", line 372, in main
+    fetch_and_append_details(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        urls=new_urls,
+        ^^^^^^^^^^^^^^
+    ...<5 lines>...
+        out_dir=args.out,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vaibhav\Desktop\keptrol_scraping_tools\keptron-tools\run_scraper_keptron.py", line 311, in fetch_and_append_details
+    write_per_industry_csvs(all_records, out_dir)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vaibhav\Desktop\keptrol_scraping_tools\keptron-tools\run_scraper_keptron.py", line 217, in write_per_industry_csvs
+    write_csv(os.path.join(out_dir, f"keptron_mumbai_{ind.key}.csv"), rows)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vaibhav\Desktop\keptrol_scraping_tools\keptron-tools\run_scraper_keptron.py", line 193, in write_csv
+    with open(path, "w", encoding="utf-8", newline="") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'data\\keptron_mumbai_clinics.csv'

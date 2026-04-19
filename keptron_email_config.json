@@ -1,0 +1,39 @@
+{
+  "gmail_user": "info@keptronelectronics.com",
+  "gmail_app_password": "qsrf eysa vwph uedi",
+  "from_name": "Keptron Electronics",
+  "brand_name": "Keptron Electronics",
+  "brand_website": "https://keptron.com/",
+  "brand_offer": "Online UPS (0.5 kVA to 100 kVA), Offline UPS (500 VA to 3 kVA), inverters (300 VA to 50 kVA), and solar energy solutions — manufactured in India since 1988",
+  "cta_text": "If power continuity matters for your operations, I'd be glad to share specs, sizing help, and a short demo. A 10-minute call is usually enough to see if we fit. I've attached our company profile for more background.",
+
+  "subject_template": "A quick note on power reliability for {company_name}",
+
+  "reply_to": "info@keptronelectronics.com",
+  "max_per_minute": 20,
+  "delay_seconds": 300,
+  "dry_run": false,
+
+  "use_ai": true,
+  "ai_provider": "ollama",
+  "local_ai_base_url": "http://127.0.0.1:11434",
+  "ai_model": "llama3.1:8b",
+  "ai_temperature": 0.5,
+  "ai_max_tokens": 400,
+  "ai_generate_full_email": true,
+
+  "site_enabled": true,
+  "site_fetch_timeout": 10,
+  "site_max_kb": 15,
+  "site_cache_path": "site_cache.json",
+  "site_max_pages": 2,
+  "site_link_keywords": ["about", "company", "services", "products", "team"],
+
+  "footer_image_path": "keptron_footer_banner.png",
+  "pdf_attachment_path": "Keptron-Company-Profile-compressed.pdf",
+
+  "sender_name": "Vishnu",
+  "sender_mobile": "9987400719",
+  "sender_title": "Sales Manager",
+  "sender_address": "Mumbai, Maharashtra, India"
+}

@@ -1,0 +1,5 @@
+Hi {company_name} team,
+
+{custom_line}Stable power is often the quietest piece of infrastructure — until it fails. Keptron Electronics has been building Online UPS systems, inverters, and solar power solutions in India since 1988, with clients spanning the Ministry of Defence, Indian Railways, IIT Bombay, BSNL, Punjab National Bank, and IndianOil.
+
+{cta}
